@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>Fawzy AI</title>
+</head>
+<body>
+
+<input id="msg">
+<button onclick="sendMessage()">إرسال</button>
+
+<div id="chat"></div>
+
+<script>
+
+function sendMessage(){
+
+let text = document.getElementById("msg").value;
+
+document.getElementById("chat").innerHTML +=
+"<p><b>أنت:</b> "+text+"</p>";
+
+setTimeout(function(){
+
+document.getElementById("chat").innerHTML +=
+"<p><b>AI:</b> مرحباً بك الباشمهندس فوزي</p>";
+
+},1000);
+
+}
+
+</script>
+
+</body>
+</html>

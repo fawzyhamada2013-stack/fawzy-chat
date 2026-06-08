@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<input id="msg">
+<button onclick="sendMessage()">إرسال</button>
+
+<div id="chat"></div>
+
+<script>
+function sendMessage(){
+    let text = document.getElementById("msg").value;
+
+    document.getElementById("chat").innerHTML +=
+    "<p>"+text+"</p>";
+
+    document.getElementById("msg").value="";
+}
+</script>
+
+</body>
+</html>
